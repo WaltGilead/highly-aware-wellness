@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://waltgilead.github.io/highly-aware-wellness/sitemap.xml
