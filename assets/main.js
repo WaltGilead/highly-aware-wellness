@@ -7,10 +7,6 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
 
-  /* ---------- Footer year ---------- */
-  const yearEl = $('#year');
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
-
   /* ---------- Header state, progress bar, floating actions ---------- */
   const header = $('#site-header');
   const progress = $('#scroll-progress');

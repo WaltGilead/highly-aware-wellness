@@ -1355,23 +1355,6 @@ address { font-style: normal; }
 .step h3 { margin: 0 0 10px; font: 400 clamp(1.4rem, 1.8vw, 1.7rem)/1.2 var(--serif); letter-spacing: -.018em; color: var(--ink); }
 .step p { margin: 0; color: var(--muted); font-size: .93rem; line-height: 1.72; }
 
-.notice {
-  display: flex;
-  align-items: flex-start;
-  gap: 14px;
-  margin-top: clamp(22px, 2.6vw, 32px);
-  padding: 20px 24px;
-  border: 1px solid rgba(27, 66, 52, .12);
-  border-radius: 18px;
-  background: rgba(251, 248, 241, .72);
-  color: #42564a;
-  font-size: .85rem;
-  line-height: 1.68;
-}
-.notice .icon { width: 20px; height: 20px; margin-top: 2px; color: var(--clay-ink); }
-.notice p { margin: 0; }
-.notice strong { color: var(--ink); }
-
 /* ---------- 13. FAQ ---------- */
 .faq { background: linear-gradient(180deg, var(--paper) 0%, #f8f4ec 100%); }
 .faq__grid {
